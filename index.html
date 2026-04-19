@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crypto Intelligence</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+</head>
+
+<body>
+
+<header class="nav">
+<div class="logo">Crypto Intelligence</div>
+<div class="menu">
+<span>Markets</span>
+<span>Analytics</span>
+<span>Developers</span>
+</div>
+<button class="btn">Get Started</button>
+</header>
+
+<section class="hero">
+<h1>Crypto Market Intelligence</h1>
+<p>Real-time analytics for digital assets</p>
+
+<div class="floating">
+<div class="glass" id="btc"></div>
+<div class="glass" id="eth"></div>
+<div class="glass" id="cap"></div>
+</div>
+</section>
+
+<section class="overview" id="overview"></section>
+
+<section class="chart-wrap">
+<div class="chart-top">
+<h2 id="chartTitle">Bitcoin Overview</h2>
+
+<div class="ranges">
+<button onclick="setDays(1)">1D</button>
+<button onclick="setDays(7)">7D</button>
+<button onclick="setDays(30)">1M</button>
+<button onclick="setDays(90)">3M</button>
+</div>
+</div>
+
+<canvas id="chart"></canvas>
+</section>
+
+<section class="coins" id="coins"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
